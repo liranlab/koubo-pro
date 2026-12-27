@@ -1,0 +1,13 @@
+{
+  "background": "#12273A",
+  "foreground": "#FFF9E8",
+  "progress": "#FFD04D",
+  "track": "#536777",
+  "title_ratio": 0.051,
+  "title_top_ratio": 0.019,
+  "track_bottom_ratio": 0.015,
+  "track_height_ratio": 0.007,
+  "gap_ratio": 0.009,
+  "font_title_path": "msyhbd.ttc",
+  "font_question_path": "msyh.ttc"
+}

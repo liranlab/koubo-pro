@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文口播精剪"
+  short_description: "一镜到底口播剪气口、校字幕、按妆容调美颜并输出双速成片与手机预览"
+  default_prompt: "使用 $koubo-pro 剪辑我指定的竖屏口播，保留自然换气和原声，配白字黑边字幕，按妆容调整美颜，给我手机预览。"
