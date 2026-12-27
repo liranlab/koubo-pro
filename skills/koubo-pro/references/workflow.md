@@ -5,7 +5,7 @@
 ## 先准备素材
 
 ```powershell
-$dir = "$env:USERPROFILE/.codex/skills/koubo-pro/scripts"
+$dir = Join-Path $HOME '.agents/skills/koubo-pro/scripts' # 已有其他可用安装时改为实际脚本目录
 $s = "$dir/studio.py"
 $env:KOUBO_FONT = 'Microsoft YaHei'
 $src = '本次指定文件.mp4'
