@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.exe
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.jpg
+*.png
+*.srt
+*.ass
+*.yuv
+*.log
+.env
+.venv/
+work/
+output/
